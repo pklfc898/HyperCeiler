@@ -4,6 +4,9 @@
 
 # HyperCeiler
 
+> 本仓库是 [ReChronoRain/HyperCeiler](https://github.com/ReChronoRain/HyperCeiler) 的个人分支，用于同步与本地定制。
+> 原项目采用 AGPL-3.0 许可证，本仓库沿用相同许可证并保留上游署名。
+
 ### Make HyperOS Great Again!
 
 简体中文&nbsp;&nbsp;|&nbsp;&nbsp;[繁體中文](/README_zh-HK.md)&nbsp;&nbsp;|&nbsp;&nbsp;[English](/README_en-US.md)&nbsp;&nbsp;|&nbsp;&nbsp;[Українська](/README_uk_UA.md)&nbsp;&nbsp;|&nbsp;&nbsp;[Português (Brasil)](/README_pt-BR.md)&nbsp;&nbsp;|&nbsp;&nbsp;[日本語](/README_ja-JP.md)
